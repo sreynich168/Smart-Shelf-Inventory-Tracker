@@ -1,0 +1,90 @@
+{
+  "system": {
+    "scan_interval": 5,
+    "detection_confidence": 0.6,
+    "enable_gui": true,
+    "debug_mode": false
+  },
+  "camera": {
+    "index": 0,
+    "resolution": [1280, 720],
+    "fps": 30
+  },
+  "detection": {
+    "method": "combined",
+    "nms_threshold": 0.4,
+    "min_area": 500,
+    "max_detections": 50
+  },
+  "alerts": {
+    "enabled": true,
+    "methods": ["console", "file"],
+    "cooldown_minutes": 60,
+    "email": {
+      "enabled": false,
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "username": "",
+      "password": "",
+      "from_email": "inventory@example.com",
+      "to_emails": ["manager@example.com"]
+    },
+    "file": {
+      "enabled": true,
+      "directory": "alerts"
+    }
+  },
+  "reports": {
+    "directory": "reports",
+    "auto_generate": true,
+    "daily_time": "18:00",
+    "weekly_day": "sunday"
+  },
+  "data": {
+    "storage_directory": "data",
+    "backup_enabled": true,
+    "retention_days": 30
+  },
+  "products": [
+    {
+      "id": "coca_cola_can",
+      "name": "Coca Cola Can",
+      "category": "Beverages",
+      "shelf_location": "A1-Top",
+      "min_stock": 10,
+      "max_stock": 50
+    },
+    {
+      "id": "pepsi_bottle",
+      "name": "Pepsi 500ml Bottle",
+      "category": "Beverages", 
+      "shelf_location": "A1-Middle",
+      "min_stock": 8,
+      "max_stock": 40
+    },
+    {
+      "id": "bread_loaf",
+      "name": "White Bread Loaf",
+      "category": "Bakery",
+      "shelf_location": "B2-Top",
+      "min_stock": 5,
+      "max_stock": 25
+    },
+    {
+      "id": "milk_carton",
+      "name": "Milk 1L Carton",
+      "category": "Dairy",
+      "shelf_location": "C1-Bottom",
+      "min_stock": 12,
+      "max_stock": 48
+    },
+    {
+      "id": "cereal_box",
+      "name": "Cornflakes Cereal Box",
+      "category": "Breakfast",
+      "shelf_location": "D3-Middle",
+      "min_stock": 6,
+      "max_stock": 30
+    }
+  ]
+}
